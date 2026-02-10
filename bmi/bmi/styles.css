@@ -1,0 +1,12 @@
+input,
+button {
+  padding: 8px;
+  margin-top: 8px;
+}
+
+#rezultatas {
+  margin-top: 15px;
+  padding: 10px;
+  font-weight: bold;
+  color: white;
+}
